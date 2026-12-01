@@ -1,0 +1,6 @@
+-Para a conexao do banco de dados com os arquivos C foram necessarias algumas configurações
+que fizemos com ajuda de uma IA. Criamos um arquivo .h e um .c para armazenar essas configurações
+e utilizarmos elas no restante do programa sem prexisar ficar repetindo o codigo. Utilizamos uma variavel 
+global (conexão) para isso.
+-Acrescentamos as funções carregar em todos os TADS (não estavam no .h na entrega 1).
+-Acrescentamos uma função para alterar a situação do animal (não estava no .h da entrega 1).
